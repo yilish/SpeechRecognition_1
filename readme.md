@@ -1,3 +1,5 @@
+
+
 # Lab1 Documentation
 
 > Course: 2021 Speech Recognition Lab1, School of Software Engineering, Tongji Univ.
@@ -214,10 +216,9 @@ def feature_transform(features: np.ndarray):
 
 # 6. How to run my code?
 
-Firstly you should run the command in the terminal, to install requirement libs. Then simply run the code.
+Firstly you should run the command in the terminal, to install requirement libs. Then simply run the code. It expects a file named `Jiading.wav` in the current directory.
 
 ```shell
 pip3 install -r requirements.txt
 python3 main.py
 ```
-
